@@ -1,21 +1,36 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "해드림공인중개사사무소",
+    "ceo": "이정화",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
+    "phone": "031-203-3633",
+    "mobile": "010-2577-7210",
+    "regNo": "41117-2025-00106",
     "bizNo": "",
-    "address": "",
-    "kakao": "",
+    "address": "경기도 수원시 영통구 덕영대로 1471번길 51, 1층",
+    "kakao": "https://open.kakao.com/o/gq6KmHUi",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "해드림 부동산 로고 투명 PNG.png",
+    "photo": "프로필업로드용2.jpg"
   },
-  "area": "",
+  "area": "영통구",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "41117",
+      "name": "경기 수원시 영통구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "영통구",
+      "code": "41117"
+    }
+  ],
+  "news": {
+    "extra": [
+      "망포역"
+    ]
+  }
 }
